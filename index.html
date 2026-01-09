@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Thought</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <img src="https://deepthought.education/assets/images/logo/logo.svg" alt="Deep Thought Logo">
+        </div>
+        <div class="navBar">
+            <a href="#" class="nav-icon"><i class="fa-solid fa-house"></i></a>
+            <a href="#" class="nav-icon"><i class="fa-solid fa-binoculars"></i></a>
+            <a href="#" class="nav-icon"><i class="fa-solid fa-screwdriver-wrench"></i></a>
+            <a href="#" class="nav-icon"><i class="fa-solid fa-bell"></i></a>
+            <button class="three-dot-btn"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+        </div>
+    </nav>
+
+    <div class="sidebar closed" id="sidebar">
+        <div class="sidebar-header">
+            <span class="sidebar-title">Journey Board</span>
+            <button class="toggle-btn" id="sidebar-toggle"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+        <div class="sidebar-content">
+            <ul>
+                <li class="active-list">Explore the world of management</li>
+                <li>Technical Project Management</li>
+                <li>Threadbuild</li>
+                <li>Structure your pointers</li>
+                <li>4SA Method</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="header-section">
+            <h1 id="project-title">Technical Project Management</h1>
+            <button class="submit-btn">Submit task</button>
+        </div>
+        <div class="description-box">
+            <h3>Explore the world of management</h3>
+            <p>As a project manager, you play an important role in leading a project through initiation, planning, execution, monitoring, controlling and completion. How? Do you want to manage each and every step of your life?</p>
+        </div>
+        <div class="asset-grid" id="asset-container"></div>
+    </div>
+    <div class="notice-board">
+        <div class="notice-header">
+            <i class="fa-solid fa-xmark close-icon"></i>
+            <div class="notice-text">Notice&nbsp;Board</div>
+        </div>
+    </div>
+
+    <div class="floating-actions">
+        <button class="fab-btn blue"><i class="fa-solid fa-question"></i></button>
+        <button class="fab-btn blue"><i class="fa-solid fa-users"></i></button>
+        <button class="fab-btn blue"><i class="fa-solid fa-calendar-days"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
